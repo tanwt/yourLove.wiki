@@ -9,7 +9,7 @@ userId | INTEGER | 当前用户id |
 topicType | INTEGER | 主题类型id |
 page | INTEGER | 页码 |
 
-ps:发布状态码,1-帮一帮，2-心得，3-话题，4-招聘
+ps:发布状态码,1-帮一帮，2-心得，3-话题，4-招聘，5-交易
 
 响应参数：
 
