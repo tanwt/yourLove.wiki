@@ -7,6 +7,7 @@
 ---|---|---
 userId | INTEGER | 当前用户id |
 topicId | INTEGER | 主题类型id |
+page | INTEGER | 页码 |
 
 
 响应参数：
