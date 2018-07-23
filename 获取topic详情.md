@@ -8,7 +8,6 @@
 userId | INTEGER | 当前用户id |
 topicId | INTEGER | 主题类型id |
 
-
 响应参数：
 
 ```
@@ -21,19 +20,25 @@ topicId | INTEGER | 主题类型id |
         "img": "4.jpg",
         "comments": [
             {
-                "likeVerdict": false,
+                "likeVerdict": true,
+                "toUId": 0,
                 "isLikeNum": 1,
                 "userAvatarUrl": "pavzx7mvy.bkt.clouddn.com/hhstu.jpg",
                 "commentId": 14,
+                "toUName": "null",
+                "toContent": "null",
                 "userName": "浩",
                 "userId": 19,
                 "content": "牛逼"
             },
             {
                 "likeVerdict": false,
+                "toUId": 19,
                 "isLikeNum": 0,
                 "userAvatarUrl": "http:///",
                 "commentId": 15,
+                "toUName": "浩",
+                "toContent": "牛逼",
                 "userName": "库",
                 "userId": 18,
                 "content": "你更牛逼"
@@ -41,13 +46,15 @@ topicId | INTEGER | 主题类型id |
         ],
         "userAvatarUrl": "http:///",
         "topicUserId": 18,
-        "title": "测试",
+        "title": "世界杯",
         "userName": "库",
         "userId": 18,
         "content": "法国VS乌拉圭一役，缺少卡瓦尼的乌拉圭，没能给法国制造太大威胁，法国则凭借瓦拉内、格里兹曼的进球2-0击败乌拉圭。法国队在比赛1个小时之后就2球领先，乌拉圭想抓住每一分每一秒，法国则盼着保持优势，这样的背景下，两队很容易引发冲突。第67分钟，双方出现一次大规模冲突，多达16人围在主裁判身边!\r\n\r\n　　第67分钟，2-0领先的法国队，在乌拉圭半场传球。禁区前沿，姆巴佩回传博格巴之后，准备冲入禁区内。不过，姆巴佩“撞”在乌拉圭球员克里斯蒂安-罗德里格斯身上，随即倒地不起，捂着脸表情非常痛苦。"
     }
 }
 ```
+
+
 
 一般错误返回：
 
