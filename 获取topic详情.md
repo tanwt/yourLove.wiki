@@ -6,7 +6,7 @@
 参数名 | 类型 | 备注 |
 ---|---|---
 userId | INTEGER | 当前用户id |
-topicType | INTEGER | 主题类型id |
+topicId | INTEGER | 主题类型id |
 
 
 响应参数：
